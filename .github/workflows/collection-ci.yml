@@ -1,0 +1,14 @@
+# SPDX-License-Identifier: MPL-2.0
+name: Collection CI
+on:
+  pull_request:
+  merge_group:
+    types: [checks_requested]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    name: CI
+    uses: stuff-of-awe/.github/.github/workflows/collection-gate.yml@ce7396e216303288c57194988e3bff485b95b327
