@@ -10,6 +10,7 @@ type safety
 * link:#proof-assistants[Proof Assistants] - Interactive theorem provers
 used to prove properties of programs.
 * link:#program-verifiers[Program verifiers] - Rust and Ada verification tools.
+* link:#logical-frameworks-and-proof-environments[Logical frameworks and proof environments]
 * link:#projects[Projects] - Projects involving provably correct code.
 * link:#books[Books] - Textbooks commonly referred to
 * link:#courses[Courses] - Online courses (youtube, university courses)
@@ -159,6 +160,23 @@ specification language, not a separate solver.
   that translates Rust programs for proof in theorem provers.
 * https://github.com/AdaCore/spark2014[SPARK and GNATprove] - Verification
   tooling for Ada programs.
+
+[[logical-frameworks-and-proof-environments]]
+=== Logical frameworks and proof environments
+
+Resource review, 8 December 2026.
+
+* https://proofs.tlapl.us/[TLA+ Proof System] — Use the proof manager to check a structured TLA+ proof. Record which backend discharged each obligation.
+* https://twelf.org/[Twelf] — Start with an LF signature, then follow how a totality declaration expresses a metatheorem about the encoding.
+* https://nuprl-web.cs.cornell.edu/book/Mathematics_Libraries.html[Nuprl] — Browse Cornell's library of constructive mathematics and follow the dependencies of a formal theorem.
+* https://www.mathematik.uni-muenchen.de/~logik/minlog/[Minlog] — Explore program extraction from a constructive proof and identify the computational content of its assumptions.
+* https://abella-prover.org/[Abella] — Follow a worked proof about a deductive system represented with binders and higher-order abstract syntax.
+* https://github.com/naproche/naproche[Naproche] — Use a ForTheL example to see how a controlled mathematical text becomes proof obligations.
+* https://jfr.unibo.it/article/view/4651[Matita] — Follow Asperti, Ricciotti and Sacerdoti Coen's 2014 tutorial through specification and interactive proof. Its examples describe the system at publication.
+* https://arend-lang.github.io/[Arend] — Work through the tutorial on dependent and path types. The independent https://github.com/weisi/awesome-arend[Awesome Arend bibliography] also points to earlier learning material.
+* https://github.com/AthenaFoundation/athena[Athena] — Follow a natural-deduction example and inspect how Athena represents assumptions, deductions and reusable methods.
+* https://github.com/teyjus/teyjus[λProlog and Teyjus] — Study higher-order logic programming with the Teyjus implementation and identify how a goal involving binders is represented.
+* https://mercurylang.org/[Mercury] — Use the language reference to compare type, mode and determinism declarations in a logic program.
 
 === Projects
 
