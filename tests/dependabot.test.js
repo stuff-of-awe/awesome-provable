@@ -129,6 +129,11 @@ test("keeps distinct plain key spellings even when YAML parses them as equal int
     expectChecks(config() + "metadata:\n  2: decimal\n  0x2: hexadecimal\n");
 });
 
+test("rejects folded and quoted spellings of the same key", () => {
+    const stdout = expectChecks(config() + 'extra:\n  ? foo\n    bar\n  : one\n  "foo bar": two\n', [KEYS]);
+    expect(stdout).toContain("Duplicate YAML key: foo bar");
+});
+
 test("accepts a weekly schedule shared by YAML alias", () => {
     expectChecks(`schedule-defaults: &weekly
   interval: weekly

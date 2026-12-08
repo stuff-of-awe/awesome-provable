@@ -32,11 +32,10 @@ function assert(ok, message) {
   if (!ok) throw new Error(message);
 }
 
-let source;
 let doc;
 let config;
 try {
-  source = readFileSync(CONFIG, "utf8");
+  const source = readFileSync(CONFIG, "utf8");
   doc = parseDocument(source, { version: "1.1", intAsBigInt: true, uniqueKeys: false });
   if (doc.errors.length) throw doc.errors[0];
   config = doc.toJS({ maxAliasCount: -1 });
@@ -93,8 +92,7 @@ test("yaml has no duplicate mapping keys", () => {
       const keys = new Set();
       for (const pair of node.items) {
         assert(isScalar(pair.key), `non-scalar mapping key: ${show(String(pair.key))}`);
-        const k = pair.key;
-        const key = k.type === "PLAIN" && k.range ? source.slice(k.range[0], k.range[1]) : String(k.value ?? "");
+        const key = pair.key.source ?? "";
         assert(!keys.has(key), `Duplicate YAML key: ${key}`);
         keys.add(key);
         checkNode(pair.value);
