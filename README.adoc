@@ -10,6 +10,7 @@ type safety
 * link:#proof-assistants[Proof Assistants] - Interactive theorem provers
 used to prove properties of programs.
 * link:#program-verifiers[Program verifiers] - Rust and Ada verification tools.
+* link:#logical-frameworks-and-proof-environments[Logical frameworks and proof environments]
 * link:#projects[Projects] - Projects involving provably correct code.
 * link:#books[Books] - Textbooks commonly referred to
 * link:#courses[Courses] - Online courses (youtube, university courses)
@@ -160,6 +161,7 @@ specification language, not a separate solver.
 * https://github.com/AdaCore/spark2014[SPARK and GNATprove] - Verification
   tooling for Ada programs.
 
+[[logical-frameworks-and-proof-environments]]
 === Logical frameworks and proof environments
 
 Resource review, 8 December 2026.
