@@ -66,6 +66,13 @@ enforce correctness properties, prove laws by writing code)
 language for declaratively creating web browser-based graphical user
 interfaces. Implemented in Haskell. It generates JavaScript with great
 performance and _no runtime exceptions_.
+* https://www.ats-lang.org/[ATS] : ATS (ATS2/Postiats is the current
+implementation) is a statically typed language with dependent types and linear
+types. Proofs are written in ATS itself (`dataprop`, `prfun`) and are erased
+after type-checking, so a verified function runs as plain code.
+** http://ats-lang.github.io/FROZEN000/DOCUMENT/INT2PROGINATS/HTML/INT2PROGINATS-BOOK-onechunk.html[Introduction to Programming in ATS]
+** https://github.com/githwxi/ATS-Xanadu[ATS3 (ATS-Xanadu)] : the successor
+under development
 
 === Proof Assistants
 
@@ -150,6 +157,8 @@ Reviewed 2026-11-07. These links point to the maintainers' upstream
 repositories; their install commands and proof outcomes were not tested for
 this collection. The tools have different proof models. Pearlite is Creusot's
 specification language, not a separate solver.
+The ATS-extsolve entry was reviewed on 2026-12-01 from the upstream source
+tree; ATS2 was not built or run for this collection.
 
 * https://github.com/creusot-rs/creusot[Creusot and Pearlite] - Contracts and
   deductive verification for Rust programs.
@@ -160,6 +169,11 @@ specification language, not a separate solver.
   that translates Rust programs for proof in theorem provers.
 * https://github.com/AdaCore/spark2014[SPARK and GNATprove] - Verification
   tooling for Ada programs.
+* https://github.com/githwxi/ATS-Postiats/tree/master/contrib/ATS-extsolve-z3[ATS-extsolve]
+  - Solver tools for ATS2 (`patsolve_z3`, `patsolve_smt2`) that take constraints
+  exported with `patsopt -tc --constraint-export` and solve them with Z3 or emit
+  them in SMT-LIB 2 format. ATS2's own checker and proofs are listed under
+  Languages.
 
 [[logical-frameworks-and-proof-environments]]
 === Logical frameworks and proof environments
